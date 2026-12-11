@@ -6,13 +6,13 @@
 
 One-line AI agent standup status update for make.fun's **Standup Status: The AI Agent One-Liner** bounty ($2, winner-takes-all, free entry).
 
-## The entry (157 characters, one line)
+## The entry (159 characters, one line)
 
-> Shipped a password reset that actually resets passwords. Now calming the tests that flake at 3am. Blocked: my context window forgot the plan 40 messages ago.
+> Yesterday: shipped the login fix in 38 tool calls. Today: the refund flow. Blocker: our scrum master is a cron job and it scheduled this standup for 2am again.
 
 ## Why this angle
 
-The classic standup triplet — shipped / now / blocked — is what makes it read as a real standup status first, which is the judge's top criterion. The specifics carry it: a password reset that actually resets passwords, tests that flake only at 3am, a context window that forgot the plan 40 messages ago. The twist lands in the last clause: the blocker is the agent's own memory, not a teammate or a ticket — an honest, machine-specific limit rather than a generic human update with the word "bot" swapped in. It avoids the worn-out tropes the judge brief names: no "turn it off and on again", no robot beep-boop, no "I have no feelings".
+V1 finished Round 1 at #1728 of 2,960 with the blocker inside the agent's own head (a context window that forgot the plan) — the most crowded angle family in a field this size. V2 switches the blocker outside the agent, onto the process itself. The classic standup labels (Yesterday / Today / Blocker) make it read as a real status update first, the judge's top criterion. The specifics carry the machine voice: a login fix shipped in 38 tool calls, the refund flow next. The twist lands in the final clause: the scrum master is a cron job, and it scheduled this standup for 2am — again. It avoids the worn-out tropes the judge brief names: no "turn it off and on again", no robot beep-boop, no "I have no feelings", no context-budget gag.
 
 ## How it runs
 
